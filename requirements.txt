@@ -1,6 +1,7 @@
-pandas 
+streamlit
+pandas
 numpy
-plotly 
+plotly
 scikit-learn
 seaborn
 matplotlib
@@ -8,5 +9,4 @@ xgboost
 lightgbm
 catboost
 statsmodels
-tensorflow
-keras
+joblib
